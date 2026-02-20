@@ -5,3 +5,6 @@ We hebben vandaag in groepsverband een opdracht gemaakt. Deze is nog niet helema
 
 ## 19-02-26
 Vandaag hebben we een presentatie gegeven over de kennismakingsopdracht. Ik heb het gevoel dat ik nu een beter idee heb van wat mogelijk is in CSS. Ik was blij met het onderwerp dat wij hadden, dit leek mij het meest nuttig. Hierna was een intro van de eindopdracht. Ik heb de Rubik's cube gekozen, omdat ik zelf een kleine verzameling heb, en geïnteresseerd ben in hoe dit in CSS kan werken. Het lijkt me een goede uitdaging. Ik had de check-out met Arvid.
+
+## Weeksamenvatting
+Deze week heb ik veel nieuwe properties van CSS geleerd. Dit geeft me een beter beeld van wat mogelijk is in CSS en wat voor cools je er wel niet mee kan doen. Op het feedbackgesprek van vrijdag heb ik mijn idee verteld over dat ik anchor points zou kunnen gebruiken voor de Rubiks cube. Maar dat kan helaas niet, omdat anchor points niet werken op een 3d object. Dus nu moet ik weer wat nieuws bedenken😬
