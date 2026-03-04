@@ -8,3 +8,6 @@ Vandaag hebben we een presentatie gegeven over de kennismakingsopdracht. Ik heb 
 
 ## Weeksamenvatting
 Deze week heb ik veel nieuwe properties van CSS geleerd. Dit geeft me een beter beeld van wat mogelijk is in CSS en wat voor cools je er wel niet mee kan doen. Op het feedbackgesprek van vrijdag heb ik mijn idee verteld over dat ik anchor points zou kunnen gebruiken voor de Rubiks cube. Maar dat kan helaas niet, omdat anchor points niet werken op een 3d object. Dus nu moet ik weer wat nieuws bedenken😬
+
+## 04-03-26
+Vandaag heb ik de kubus opgebouwd. Ik heb variabele kleuren gegeven aan de zijkanten, zodat ik deze later gemakkelijk thema's kan geven. Na Sanne te hebben gesproken, ga ik mijn Rubik's cube weer omgooien, omdat de manier hoe ik het deed, niet goed te rotaten was. Dit staat in de commit van 04-03-26. Ik ga morgen op een andere branch dit aanpassen om met andere positionering te werken. Ik had de check-out met
