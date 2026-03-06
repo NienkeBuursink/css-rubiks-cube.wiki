@@ -14,3 +14,6 @@ Vandaag heb ik de kubus opgebouwd. Ik heb variabele kleuren gegeven aan de zijka
 
 ## 05-03-26
 Ik was eerst vandaag heel koppig aan het doen, en toch op mijn manier te positioneren en animeren. Dit werkte natuurlijk niet 😥. Uiteindelijk heb ik dus toch maar wel geluisterd naar Sanne. Dit lukte me in eerste instantie ook niet, maar na het nummeren van de kubussen in de Rubiks, ben ik er uiteindelijk wel uitgekomen! De eerste draai staat er nu ook op. En ik heb een leuke transformer modus gemaakt. Ik had de check-out met Rafi.
+
+## Weeksamenvatting
+Ik zie het leven weer zitten 😅 Ik ga volgende week aan de gang met extra rotaties en style queries. Ook wil ik de typografie cursus volgen voor een coole heading. 
