@@ -19,4 +19,4 @@ Ik was eerst vandaag heel koppig aan het doen, en toch op mijn manier te positio
 Ik zie het leven weer zitten 😅 Ik ga volgende week aan de gang met extra rotaties en style queries. Ook wil ik de typografie cursus volgen voor een coole heading. 
 
 ## 11-03-26
-Vandaag heb ik de eerste vijf rotaties gemaakt in CSS. Dit werkt op een blokje na. Deze lukt me nog niet met het animeren. Ik heb een cursus over style queries gevolgd. Ik weet nog niet zeker hoe ik deze wil gaan toepassen. Voor translates voor bijv de transformer modus, lijkt mij niet handig, dan moet ik veel dubbele code schrijven. Ik had de check-out met
+Vandaag heb ik de eerste vijf rotaties gemaakt in CSS. Dit werkt op een blokje na. Deze lukt me nog niet met het animeren. Ik heb een cursus over style queries gevolgd. Ik weet nog niet zeker hoe ik deze wil gaan toepassen. Voor translates voor bijv de transformer modus, lijkt mij niet handig, dan moet ik veel dubbele code schrijven. Ik had de check-out met Romy.
