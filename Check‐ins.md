@@ -23,3 +23,6 @@ Vandaag heb ik de eerste vijf rotaties gemaakt in CSS. Dit werkt op een blokje n
 
 ## 12-03-26
 Ik heb vandaag de andere manier van roteren geprobeerd. Ik ben nu tot de 14 rotaties gekomen! Ik wil eigenlijk tot de 16, maar dat gaat me wel snel lukken denk ik. Ik heb ook een idee voor de typografie. Ik wil een soort multiply-layer, zodat de text de tegenovergestelde kleur wordt van de kubus. Ik heb het geprobeerd met een mix-blend-mode, maar dit werkt nog niet. Ik had de check-out met Senna.
+
+## Weeksamenvatting
+De rotaties zijn af!! Ik zou nu graag willen dat hij bij de transformer:checked een andere animatie doet. Maar eerst wil ik kijken of ik nog een coole overlay van de tekst kan maken. 
