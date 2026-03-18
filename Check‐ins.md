@@ -29,3 +29,8 @@ De rotaties zijn af!! Ik zou nu graag willen dat hij bij de transformer:checked 
 
 ## 17-03-26
 Ik heb vandaag onderzoek gedaan naar de mix-blend-mode in CSS. ik merkte dat dit niet deed wat ik voor ogen had, omdat de kubus in een 3D scene staat. Ik had naar aanleiding daarvan, het artikel gelezen van Ana Tudor - Things to Watch Out for When Working with CSS 3D. Ik wilde hiermee een soort omzeiling vinden voor het probleem. Ik was het artikel aandachtig aan het lezen, tot ik opeens een kopje zag met mix-blend-mode, en dat dit dus niet zou werken. Gelukkig kwam ze ook met een oplossing. Voor mij betekende dit dat ik een extra container tussen de H1 en de Rubiks moest zetten, en daarop de mix-blend-mode, perspective, etc. Nu is dat gelukt!! Ik vind het alleen visueel niet echt mooi, dus ik heb het een optie gemaakt met een checkbox. Ik had de check-out met Alisha.
+
+# Eind documentatie
+Ik heb uiteindelijk een 3D Rubiks kubus gemaakt die op een hover roteert tot een patroon van 16 moves. De site heeft 3 verschillende checkboxes met de thema's: Transparent mode, Transformer mode en Opposite Day. Transparent mode maakt de kleuren van de kubus transparant. De Transformer mode verandert de kubus in een poppetje. Als deze thema's allebei aan staan, zie je dat de transformer ook organen heeft. Opposite Day zorgt ervoor dat de kleuren tegenovergesteld worden, en dat de letters van de header hier doorheen schijnen. <br>
+![hero](../wiki-images/hero.png)
+
