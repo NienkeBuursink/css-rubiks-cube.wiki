@@ -37,6 +37,7 @@ Ik heb uiteindelijk een 3D Rubiks kubus gemaakt die op een hover roteert tot een
 <img width="33%" alt="transformer" src="https://github.com/user-attachments/assets/4977bf9a-0851-401c-94cf-3e83a5d9faa2" />
 <img width="33%" alt="opposite-day" src="https://github.com/user-attachments/assets/b9da6d05-15bd-4c4f-b2ab-cae5ac2790aa" />
 
+
 Mijn eerste en tweede aanpak van de kubus rotaties werkten tot een bepaald punt, maar daarna werd het te ingewikkeld en kon mijn manier niet meer. Ik heb nog een tijd toch geprobeerd om het op mijn manier te laten werken, terwijl Sanne al lang had gezegd dat dit niet zou kunnen. Achteraf gezien wil ik niet zeggen dat ik spijt heb van de koppige experimenten die ik daarna heb gedaan, want het heeft me wel meer kennis gegeven over wat ik aan het doen was. Daarom snapte ik later ook beter hoe het wel moest en verliep dat juist erg soepel.
 
 Ik ben trots op de hoeveelheid kennis die ik heb opgedaan tijdens dit vak. Ik heb het gevoel dat ik veel heb geleerd en dat snel heb kunnen toepassen. Ik wist voor dit vak nog niets over 3D in CSS, en nu kan ik opeens in 3D animeren en weet ik waar de valkuilen van 3D CSS zitten.
