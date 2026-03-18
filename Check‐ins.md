@@ -32,5 +32,8 @@ Ik heb vandaag onderzoek gedaan naar de mix-blend-mode in CSS. ik merkte dat dit
 
 # Eind documentatie
 Ik heb uiteindelijk een 3D Rubiks kubus gemaakt die op een hover roteert tot een patroon van 16 moves. De site heeft 3 verschillende checkboxes met de thema's: Transparent mode, Transformer mode en Opposite Day. Transparent mode maakt de kleuren van de kubus transparant. De Transformer mode verandert de kubus in een poppetje. Als deze thema's allebei aan staan, zie je dat de transformer ook organen heeft. Opposite Day zorgt ervoor dat de kleuren tegenovergesteld worden, en dat de letters van de header hier doorheen schijnen. <br>
-![hero](./wiki-images/hero.png)
+<img width="1279" height="805" alt="hero" src="https://github.com/user-attachments/assets/349f8e8d-cd7a-43ee-b85b-9f6985f58405" />
+<img width="907" height="601" alt="transformer" src="https://github.com/user-attachments/assets/4977bf9a-0851-401c-94cf-3e83a5d9faa2" />
+<img width="549" height="425" alt="opposite-day" src="https://github.com/user-attachments/assets/b9da6d05-15bd-4c4f-b2ab-cae5ac2790aa" />
+
 
