@@ -41,5 +41,7 @@ Mijn eerste en tweede aanpak van de kubus rotaties werkten tot een bepaald punt,
 
 Ik ben trots op de hoeveelheid kennis die ik heb opgedaan tijdens dit vak. Ik heb het gevoel dat ik veel heb geleerd en dat snel heb kunnen toepassen. Ik wist voor dit vak nog niets over 3D in CSS, en nu kan ik opeens in 3D animeren en weet ik waar de valkuilen van 3D CSS zitten.
 
+Het lijkt me leuk om in de toekomst meer met 3D te doen in websites. Ik wil ook graag three.js leren. Dan weet ik namelijk in bepaalde gevallen welke optie handiger is om te gebruiken: 3D CSS of three.js. 
+
 
 
